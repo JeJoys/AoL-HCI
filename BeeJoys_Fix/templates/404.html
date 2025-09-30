@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Tidak Ditemukan - BeeJoys</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/styles.css">
+    <style>
+        .error-container {
+            text-align: center;
+            padding: 5rem 1rem;
+        }
+        
+        .error-code {
+            font-size: 8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0;
+            line-height: 1;
+        }
+        
+        .error-message {
+            font-size: 2rem;
+            font-weight: 600;
+            margin: 1rem 0 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <a href="/templates/index.html">
+                <img src="/static/images/logo.png" alt="BeeJoys Logo" class="logo">
+            </a>
+            <div class="nav-links">
+                <a href="/templates/destination.html">Destination</a>
+                <a href="/templates/book.html">Travel Now</a>
+                <a href="/templates/about.html">About Us</a>
+                <a href="/templates/contact.html">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 404 Error Message -->
+    <section class="container error-container">
+        <div class="error-code">404</div>
+        <div class="error-message">Halaman Tidak Ditemukan</div>
+        <p>Maaf, halaman yang Anda cari tidak dapat ditemukan atau mungkin telah dipindahkan.</p>
+        <a href="/templates/index.html" class="cta-button">
+            <i class="fas fa-home me-2"></i> Kembali ke Beranda
+        </a>
+    </section>
+
+    <!-- Footer -->
+   <footer>
+        <div class="footer-container">
+            <img src="/static/images/logo.png" alt="BeeJoys Logo" class="footer-logo">
+            <div class="app-links">
+                <a href="#" target="_blank">
+                    <img src="/static/images/google-play.jpg" alt=" ">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="/static/images/app-store.jpg" alt="Download on App Store">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

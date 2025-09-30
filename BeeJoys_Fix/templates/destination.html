@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - BeeJoys</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <a href="/templates/index.html">
+                <img src="/static/images/logo.png" alt="BeeJoys Logo" class="logo">
+            </a>
+            <div class="nav-links">
+                <a href="/templates/destination.html">Destination</a>
+                <a href="/templates/book.html">Travel Now</a>
+                <a href="/templates/about.html">About Us</a>
+                <a href="/templates/contact.html">Contact Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Popular Destinations -->
+    <section class="container"style="display: flex; flex-direction: column; align-items: center;">
+        <h2 class="section-title">Most Popular!</h2>
+        <div class="destinations-grid">
+            <!-- Destination 1 -->
+            <div class="destination-card" data-destination="Kecak Bali">
+                <img src="/static/images/bali.jpg" alt="Kecak Bali" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.8</span>
+                    </div>
+                    <div class="destination-name">Kecak Bali</div>
+                </div>
+            </div>
+            
+            <!-- Destination 2 -->
+            <div class="destination-card" data-destination="Snorkeling Wakatobi">
+                <img src="/static/images/wakatobi.jpg" alt="Snorkeling Wakatobi" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.6</span>
+                    </div>
+                    <div class="destination-name">Snorkeling Wakatobi</div>
+                </div>
+            </div>
+            
+            <!-- Destination 3 -->
+            <div class="destination-card" data-destination="Jeep Bromo">
+                <img src="/static/images/bromo.jpg" alt="Jeep Bromo" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.6</span>
+                    </div>
+                    <div class="destination-name">Jeep Bromo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Destinations -->
+    <section class="container"style="display: flex; flex-direction: column; align-items: center;">
+        <h2 class="section-title">Other Destination</h2>
+        <div class="destinations-grid">
+            <!-- Destination 1 -->
+            <div class="destination-card" data-destination="Bandung">
+                <img src="/static/images/bandung.jpg" alt="Bandung" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Bandung</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">255 People like this</div>
+            </div>
+            
+            <!-- Destination 2 -->
+            <div class="destination-card" data-destination="Jogja">
+                <img src="/static/images/jogja.jpeg" alt="Wakatobi" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Jogjakarta</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">255 People like this</div>
+            </div>
+            
+            <!-- Destination 3 -->
+            <div class="destination-card" data-destination="Lombok">
+                <img src="/static/images/lombok.jpg" alt="Lombok" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Lombok</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">180 People like this</div>
+            </div>
+            
+            <!-- Destination 4 -->
+            <div class="destination-card" data-destination="Banda">
+                <img src="/static/images/banda.jpeg" alt="Banda" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Banda Neira</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">355 People like this</div>
+            </div>
+            
+            <!-- Destination 5 -->
+            <div class="destination-card" data-destination="Surabaya">
+                <img src="/static/images/surabaya.jpeg" alt="Wakatobi" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Surabaya</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">255 People like this</div>
+            </div>
+            
+            <!-- Destination 6 -->
+            <div class="destination-card" data-destination="Bogor">
+                <img src="/static/images/bogor.jpg" alt="Bromo" class="destination-img">
+                <div class="destination-name" style="position: absolute; bottom: 20px; left: 20px; color: white; font-size: 24px; font-weight: bold;">Bogor</div>
+                <div style="position: absolute; bottom: 20px; right: 20px; color: white; font-size: 14px;">180 People like this</div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Back to Home -->
+    <div class="container text-center" style="margin-left: 3rem; margin-top: 4rem;">
+        <a href="/templates/index.html" class="cta-button">Back to home</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <img src="/static/images/logo.png" alt="BeeJoys Logo" class="footer-logo">
+            <div class="app-links">
+                <a href="#" target="_blank">
+                    <img src="/static/images/google-play.jpg" alt=" ">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="/static/images/app-store.jpg" alt="Download on App Store">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/static/js/validation.js"></script>
+</body>
+</html>

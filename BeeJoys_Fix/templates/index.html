@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BeeJoys - Travel Agency</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../static/css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <a href="/templates/index.html">
+                <img src="../static/images/logo.png" alt="BeeJoys Logo" class="logo">
+            </a>
+            <div class="nav-links">
+                <a href="/templates/destination.html">Destination</a>
+                <a href="/templates/book.html">Travel Now</a>
+                <a href="/templates/about.html">About Us</a>
+                <a href="/templates/contact.html">Contact Us</a>    
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1></h1>
+        </div>
+    </section>
+
+    <!-- Popular Destinations -->
+    <section class="container" style="display: flex; flex-direction: column; align-items: center;">
+        <h2 class="section-title">Most Popular!</h2>
+        <div class="destinations-grid">
+            <!-- Destination 1 -->
+            <div class="destination-card" data-destination="Kecak Bali">
+                <img src="../static/images/bali.jpg" alt="Kecak Bali" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.8</span>
+                    </div>
+                    <div class="destination-name">Kecak Bali</div>
+                </div>
+            </div>
+            
+            <!-- Destination 2 -->
+            <div class="destination-card" data-destination="Snorkeling Wakatobi">
+                <img src="/static/images/wakatobi.jpg" alt="Snorkeling Wakatobi" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.6</span>
+                    </div>
+                    <div class="destination-name">Snorkeling Wakatobi</div>
+                </div>
+            </div>
+            
+            <!-- Destination 3 -->
+            <div class="destination-card" data-destination="Jeep Bromo">
+                <img src="/static/images/bromo.jpg" alt="Jeep Bromo" class="destination-img">
+                <div class="destination-info">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.6</span>
+                    </div>
+                    <div class="destination-name">Jeep Bromo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Destination -->
+    <div class="container" style="margin-top: 4rem; display: flex; justify-content: flex-end;">
+        <a href="/templates/destination.html" class="cta-button">Other Destination</a>
+    </div>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2><img src="../static/images/logo.png" alt="BeeJoys Logo" class="footer-logo"></h2>
+            <div class="about-text">
+                <p>
+                    Leading travel agency in Indonesia, established in Jakarta in 2020. With branches in Medan, 
+                    Surabaya, and Jakarta, it offers various travel packages and is known for its high-quality 
+                    service. To expand globally and enhance customer experience, VSTravel is developing a new 
+                    website to showcase its travel packages.
+                </p>
+            </div>
+            <a href="/templates/about.html" class="cta-button mt-4">More Information about us?</a>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <img src="/static/images/logo.png" alt="BeeJoys Logo" class="footer-logo">
+            <div class="app-links">
+                <a href="#" target="_blank">
+                    <img src="/static/images/google-play.jpg" alt=" ">
+                </a>
+                <a href="#" target="_blank">
+                    <img src="/static/images/app-store.jpg" alt=" ">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/static/js/validation.js"></script>
+</body>
+</html>
